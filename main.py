@@ -15,3 +15,8 @@ for x  in persona:
  #   print (i)
     
     
+#uso de merga en python
+frutas = ["uva", "pera", "manzana"]
+print ("imprimiar lista de frutas")
+frutas.append("sandia")
+print(frutas)
