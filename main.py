@@ -1,7 +1,7 @@
 numeros = [1,5,50,3,14,2]
 numeros.sort()
 #numeros.filter(lambda x: x % 2 == 0)
-
+#definicion de un diccionario con dos registro
 persona = [{"nombre":"juan", "edad": 30, "ciudad": "Madrid"}
            ,{"nombre":"Ivan", "edad": 35, "ciudad": "Lima"}
            ]
